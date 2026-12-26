@@ -1,2 +1,1 @@
-# MOF-SEM-AI-Agent
-Researcher-supervised agentic AI framework for SEM-based morphological characterization of metal–organic frameworks.
+Place your private ZIF8_deployment_models.zip from notebook Section 15.1 here, or select it through the application's model uploader. Do not unpack it. The model weights are not bundled with the source code. Do not publish trained models or experimental images without the researcher's authorization.
